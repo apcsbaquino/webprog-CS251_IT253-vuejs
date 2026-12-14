@@ -48,7 +48,7 @@
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 
 <script>
-  const app = Vue.createApp({
+  const app2 = Vue.createApp({
    data() {
     return {
       manyFoods: [
@@ -64,7 +64,7 @@
    }
   })
   
-  app.mount('#app2')
+  app2.mount('#app2')
 
 </script>
 
