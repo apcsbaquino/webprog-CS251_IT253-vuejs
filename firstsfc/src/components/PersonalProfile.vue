@@ -26,7 +26,7 @@
     <main class="layout">
       <aside class="column left-column">
         <section class="panel profile">
-          <img class="avatar" src="profile.jpeg" alt="Profile picture">
+          <img class="avatar" src="/profile.jpeg" alt="Profile picture">
           <h2>Samantha Erin B. Aquino</h2>
           <div class="status">● ONLINE & CODING</div>
           <div class="tags">
@@ -334,37 +334,37 @@ export default {
           title: 'Butterflies',
           emoji: '🦋',
           category: 'Butterflies',
-          src: 'https://as-prod.asyncgw.teams.microsoft.com/v1/objects/0-jhb-d2-ba933b112f1f3ec14c53570f513c2f6f/views/imgpsh_fullsize'
+          src: '/butterflies.jpeg'
         },
         {
           title: 'My BFF Liz',
           emoji: '🌸',
           category: 'People',
-          src: 'https://as-prod.asyncgw.teams.microsoft.com/v1/objects/0-jhb-d3-f1890f71d88572407fe5c579468cb894/views/imgpsh_fullsize'
+          src: '/liz.jpeg'
         },
         {
           title: 'Reze Arc',
           emoji: '💻',
           category: 'Cosplay',
-          src: 'https://as-prod.asyncgw.teams.microsoft.com/v1/objects/0-jhb-d9-ccc10a20a0c9bf11e874a56263ee9d5c/views/imgpsh_fullsize'
+          src: '/reze.jpeg'
         },
         {
           title: 'My kitten Vani',
           emoji: '🐱',
           category: 'Cats',
-          src: 'vani.jpeg'
+          src: '/vani.jpeg'
         },
         {
           title: 'Fem Draco cosplay',
           emoji: '🎮',
           category: 'Cosplay',
-          src: 'draco.jpeg'
+          src: '/draco.jpeg'
         },
         {
           title: 'My cat Patches',
           emoji: '🐾',
           category: 'Cats',
-          src: 'image (6).jpeg'
+          src: '/patches.jpeg'
         }
       ]
     }
