@@ -334,7 +334,7 @@ export default {
           title: 'Butterflies',
           emoji: '🦋',
           category: 'Butterflies',
-          src: '/butterflies.jpeg'
+          src: '/butterflies.png'
         },
         {
           title: 'My BFF Liz',
@@ -346,7 +346,7 @@ export default {
           title: 'Reze Arc',
           emoji: '💻',
           category: 'Cosplay',
-          src: '/reze.jpeg'
+          src: '/reze.png'
         },
         {
           title: 'My kitten Vani',
@@ -364,7 +364,7 @@ export default {
           title: 'My cat Patches',
           emoji: '🐾',
           category: 'Cats',
-          src: '/patches.jpeg'
+          src: '/patches.png'
         }
       ]
     }
@@ -759,3 +759,4 @@ footer a { color: var(--pink-dark); }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 </style>
+```[cite: 16, 17]
