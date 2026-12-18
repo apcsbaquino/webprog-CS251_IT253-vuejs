@@ -9,8 +9,8 @@
 export default {
   data() {
     return {
-      name: 'CATZ',
-      message: 'I LOVE CATS'
+      name: 'spaghettiiz',
+      message: 'I LOVE SPAGHET'
     }
   }
 };
